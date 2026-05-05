@@ -1,0 +1,21 @@
+{
+  "name": "com.rinval.savesystem",
+  "version": "1.1.0",
+  "displayName": "Save System Pro",
+  "description": "Drop-in save solution for Unity. One-line saves, attribute-based auto-saving, slots, auto-save, AES-256 encryption, save versioning with migration, cloud hooks. Use SaveSystem.Save(\"gold\", 500) or the SSP short alias.",
+  "unity": "2020.3",
+  "unityRelease": "0f1",
+  "keywords": [ "save", "load", "serialization", "encryption", "migration", "save-slots", "auto-save", "persistence" ],
+  "author": {
+    "name": "Rinval Games",
+    "email": "contact@rinvalai.com",
+    "url": "https://rinvalai.com"
+  },
+  "samples": [
+    {
+      "displayName": "Demo Scene",
+      "description": "End-to-end demo: saveable player, inventory, slot UI, runtime prefab spawning. Drop-in scene to record video walkthroughs.",
+      "path": "Samples~/DemoScene"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+    "name": "Rinval.SaveSystem.Demo",
+    "rootNamespace": "Rinval.SaveSystem.Demo",
+    "references": [
+        "Rinval.SaveSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
